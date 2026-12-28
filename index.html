@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mariano Brizuela · Desarrollo de Software &amp; IA</title>
+  <meta name="description" content="Mariano Brizuela: desarrollo web, apps móviles, sistemas a medida e integración de asistentes y modelos de IA para empresas, emprendimientos e instituciones.">
+  <link rel="icon" type="image/png" href="assets/logo.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="nav">
+    <div class="nav-inner">
+      <a href="#top" class="logo" aria-label="Mariano Brizuela — Inicio">
+        <img src="assets/logo.png" alt="Logo Mariano Brizuela" width="44" height="44">
+      </a>
+      <div class="nav-right">
+        <nav>
+          <a href="#servicios" data-i18n="nav_services">Servicios</a>
+          <a href="#proyectos" data-i18n="nav_projects">Proyectos</a>
+          <a href="#sobre-mi" data-i18n="nav_about">Sobre mí</a>
+          <a href="#contacto" data-i18n="nav_contact">Contacto</a>
+        </nav>
+        <div class="lang-switch" role="group" aria-label="Idioma / Language">
+          <button type="button" data-lang="es" aria-pressed="true">ES</button>
+          <button type="button" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <p class="eyebrow" data-i18n="hero_eyebrow">Ingeniería Informática (UBA) · Buenos Aires, Argentina</p>
+      <h1>Mariano Brizuela</h1>
+      <p class="lead" data-i18n="hero_lead">Desarrollo plataformas web, aplicaciones móviles y sistemas a medida — incluyendo asistentes inteligentes y modelos predictivos integrados a tu operación, desde la arquitectura hasta producción.</p>
+      <div class="cta">
+        <a class="btn primary" href="#contacto" data-i18n="cta_contact">Contame tu proyecto</a>
+        <a class="btn" href="#proyectos" data-i18n="cta_projects">Ver proyectos</a>
+        <a class="btn" href="https://www.linkedin.com/in/mariano-brizuela-6a2759127" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn" href="https://github.com/MarBL00126" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </section>
+
+    <section id="servicios">
+      <h2 data-i18n="srv_heading">Qué construyo</h2>
+      <div class="services-grid">
+        <div class="service-card">
+          <h3 data-i18n="srv1_title">Aplicaciones web y portales</h3>
+          <p data-i18n="srv1_desc">Sitios y plataformas rápidas, seguras y responsive, con paneles de administración, gestión de contenido y control de roles.</p>
+        </div>
+        <div class="service-card">
+          <h3 data-i18n="srv2_title">Apps móviles y sistemas de gestión</h3>
+          <p data-i18n="srv2_desc">Aplicaciones Android y PWA, APIs REST, cobros online, credenciales o entradas con QR y flujos operativos a medida.</p>
+        </div>
+        <div class="service-card">
+          <h3 data-i18n="srv3_title">Integración de IA y datos</h3>
+          <p data-i18n="srv3_desc">Asistentes conectados a tu documentación (RAG), modelos predictivos y análisis de datos integrados en tus sistemas, con controles de precisión y privacidad.</p>
+        </div>
+        <div class="service-card">
+          <h3 data-i18n="srv4_title">Arquitectura, despliegue y soporte</h3>
+          <p data-i18n="srv4_desc">Diseño de bases de datos, puesta en producción en la nube y acompañamiento continuo para que el sistema evolucione sin frenarse.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="proyectos">
+      <h2 data-i18n="proj_heading">Proyectos</h2>
+      <p class="section-lead" data-i18n="proj_lead">Plataformas y sistemas reales desplegados en producción: herramientas médicas, asistentes con IA, portales de contenido y aplicaciones de gestión.</p>
+      <div class="grid">
+        <article class="card featured has-media">
+          <a class="card-media" href="https://diagnosticar.infra.cluster.qb.fcen.uba.ar/" target="_blank" rel="noopener" aria-label="Abrir demo de diagnostic.ar">
+            <img src="assets/diagnosticar.png" alt="Captura de pantalla de la plataforma diagnostic.ar">
+          </a>
+          <div class="card-body">
+            <span class="badge" data-i18n="diag_badge">Destacado · Proyecto final de carrera · FIUBA</span>
+            <h3>diagnostic.ar</h3>
+            <p data-i18n-html="diag_desc">Proyecto final de carrera en equipo (FIUBA) desarrollado en colaboración con el Laboratorio de Bioinformática de la UBA: plataforma web gratuita y en español que ordena genes candidatos a partir de los síntomas de un paciente, buscando acortar el diagnóstico de enfermedades poco frecuentes. <strong>Mi aporte:</strong> responsable del mecanismo de repreguntas (diseño e implementación principal del selector por ganancia de información y redacción controlada con LLM + guardrails en servidor).</p>
+            <p class="team" data-i18n="diag_team">Junto a: Mateo Alvarez, Gonzalo Bustamante y Lucía Lourengo Caridade · Dir. Ing. Damián Martinelli</p>
+            <ul class="tags">
+              <li>Python</li><li>FastAPI</li><li data-i18n="diag_tag_info">Teoría de la información</li><li>LLM</li><li>HPO</li><li>Docker</li>
+            </ul>
+            <div class="links">
+              <a href="https://diagnosticar.infra.cluster.qb.fcen.uba.ar/" target="_blank" rel="noopener" data-i18n="view_demo">Ver demo ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <a class="card-media" href="https://atb-ninez-production.up.railway.app/" target="_blank" rel="noopener" aria-label="Abrir demo de SalvAR">
+            <img src="assets/salvar.png" alt="Captura de pantalla de la consola operativa de SalvAR" loading="lazy">
+          </a>
+          <div class="card-body">
+            <span class="badge" data-i18n="salvar_badge">Ganador Social &amp; Finalista · FIUBATON 2026</span>
+            <h3>SalvAR</h3>
+            <p data-i18n-html="salvar_desc">Arquitectura de microservicios para detección temprana de riesgo en niños y adolescentes: procesa datos fragmentados en tiempo real y emite alertas explicables para trabajadores sociales, resguardando la identidad mediante tokenización y auditoría. En evolución hacia un enfoque integral de prevención infantil (protección, nutrición, salud y educación). <strong>Mi aporte:</strong> desarrollo técnico completo (core en Spring Boot, servicios de ML/NLP en FastAPI y frontend), a partir de la propuesta e investigación del equipo.</p>
+            <p class="team" data-i18n="salvar_team">Junto a: Sofía Montes de Oca, Valentina Pace, Lourdes Figueroa y Zoe Pocai</p>
+            <ul class="tags">
+              <li>Java</li><li>Spring Boot</li><li>Python</li><li>FastAPI</li><li>XGBoost</li><li>SHAP</li><li>ChromaDB</li><li>PostgreSQL</li>
+            </ul>
+            <div class="links">
+              <a href="https://atb-ninez-production.up.railway.app/" target="_blank" rel="noopener" data-i18n="view_demo">Ver demo ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <a class="card-media" href="https://agroaid-production.up.railway.app/" target="_blank" rel="noopener" aria-label="Abrir demo de AgroAid">
+            <img src="assets/agroaid.png" alt="Captura de pantalla de AgroAid" loading="lazy">
+          </a>
+          <div class="card-body">
+            <span class="badge" data-i18n="agro_badge">En evolución · Pilotos abiertos</span>
+            <h3>AgroAid</h3>
+            <p data-i18n="agro_desc">Asistente y capa de seguridad para consultas agrícolas en Latinoamérica (nacido en el Hackathon Global South AI Safety 2026). Evalúa consultas rurales de alto riesgo, recupera evidencia verificable (RAG sobre documentos técnicos), pregunta cuando falta contexto y se abstiene si no puede justificar una recomendación segura. En mejora continua y abierta a productores y organizaciones interesadas en probarla o adaptarla.</p>
+            <ul class="tags">
+              <li>Python</li><li>FastAPI</li><li>RAG</li><li>LangChain</li><li>ChromaDB</li><li>Gemini</li><li>PostgreSQL</li>
+            </ul>
+            <div class="links">
+              <a href="https://agroaid-production.up.railway.app/" target="_blank" rel="noopener" data-i18n="view_demo">Ver demo ↗</a>
+              <a href="#contacto" data-i18n="agro_cta">Consultar piloto →</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <a class="card-media" href="https://balonalaire-production.up.railway.app/" target="_blank" rel="noopener" aria-label="Abrir demo de Balón al Aire">
+            <img src="assets/balonalaire.png" alt="Captura de pantalla de Balón al Aire" loading="lazy">
+          </a>
+          <div class="card-body">
+            <span class="badge" data-i18n="balon_badge">Freelance · Cliente real</span>
+            <h3>Balón al Aire</h3>
+            <p data-i18n="balon_desc">Sitio público de noticias de básquet (Liga Argentina, Básquet Nacional e Internacional) y panel de administración con roles (admin/editor), gestión de categorías, buscador, subida de archivos a storage S3 y recuperación de contraseña.</p>
+            <ul class="tags">
+              <li>Java</li><li>Spring Boot</li><li>PostgreSQL</li><li>REST API</li><li>S3</li><li>Testcontainers</li>
+            </ul>
+            <div class="links">
+              <a href="https://balonalaire-production.up.railway.app/" target="_blank" rel="noopener" data-i18n="view_demo">Ver demo ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <a class="card-media" href="https://villaapp-production.up.railway.app/players" target="_blank" rel="noopener" aria-label="Abrir demo de VillaApp">
+            <img src="assets/villaapp.png" alt="Captura de pantalla de VillaApp" loading="lazy">
+          </a>
+          <div class="card-body">
+            <span class="badge" data-i18n="villa_badge">Lista para adaptar · Web &amp; Mobile</span>
+            <h3>VillaApp</h3>
+            <p data-i18n="villa_desc">Base de aplicación web (PWA) y móvil (Android) para clubes deportivos: plantel, noticias, gestión de socios, autenticación JWT, códigos QR y API REST documentada con OpenAPI. Prototipada inicialmente para un club de básquet y lista para adaptarse a la identidad y procesos de otras instituciones.</p>
+            <ul class="tags">
+              <li>Java</li><li>Spring Boot</li><li>React</li><li>TypeScript</li><li>Capacitor</li><li>PostgreSQL</li><li>Docker</li>
+            </ul>
+            <div class="links">
+              <a href="https://villaapp-production.up.railway.app/players" target="_blank" rel="noopener" data-i18n="view_demo">Ver demo ↗</a>
+              <a href="#contacto" data-i18n="villa_cta">Adaptarla a tu institución →</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="sobre-mi">
+      <h2 data-i18n="about_heading">Sobre mí</h2>
+      <p data-i18n="about_p">Soy desarrollador de software, formado en Ingeniería Informática en la UBA. Trabajo de forma directa con empresas, emprendimientos, profesionales e instituciones — sin intermediarios, acompañando todo el proceso desde la idea y el diseño hasta el sistema funcionando en producción.</p>
+      <ul class="tags big">
+        <li>Java</li><li>Spring Boot</li><li>Python</li><li>FastAPI</li><li>React</li><li>TypeScript</li><li>PostgreSQL</li><li>Docker</li><li>RAG / LangChain</li><li>XGBoost</li><li>Git</li>
+      </ul>
+    </section>
+
+    <section id="contacto">
+      <h2 data-i18n="contact_heading">Contacto</h2>
+      <p data-i18n="contact_p">¿Tenés una idea o necesitás desarrollar una plataforma a medida? Escribime y lo charlamos.</p>
+      <div class="contact-cards">
+        <a class="contact-card" href="mailto:marianobrizuela6@gmail.com">
+          <span class="contact-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path fill="currentColor" d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2Zm0 4-8 5-8-5V6l8 5 8-5v2Z"/></svg>
+          </span>
+          <span class="contact-text">
+            <span class="contact-label">Email</span>
+            <span class="contact-value">marianobrizuela6@gmail.com</span>
+          </span>
+        </a>
+        <a class="contact-card" href="https://www.linkedin.com/in/mariano-brizuela-6a2759127" target="_blank" rel="noopener">
+          <span class="contact-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path fill="currentColor" d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z"/></svg>
+          </span>
+          <span class="contact-text">
+            <span class="contact-label">LinkedIn</span>
+            <span class="contact-value">Mariano Brizuela ↗</span>
+          </span>
+        </a>
+        <a class="contact-card" href="https://github.com/MarBL00126" target="_blank" rel="noopener">
+          <span class="contact-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2C6.48 2 2 6.58 2 12.26c0 4.53 2.87 8.37 6.84 9.73.5.09.68-.22.68-.49 0-.24-.01-.88-.01-1.73-2.78.62-3.37-1.37-3.37-1.37-.45-1.18-1.11-1.5-1.11-1.5-.91-.64.07-.63.07-.63 1 .07 1.53 1.06 1.53 1.06.89 1.57 2.34 1.12 2.91.85.09-.66.35-1.12.63-1.38-2.22-.26-4.56-1.14-4.56-5.08 0-1.12.39-2.04 1.03-2.76-.1-.26-.45-1.31.1-2.73 0 0 .84-.28 2.75 1.05A9.3 9.3 0 0 1 12 6.84c.85 0 1.71.12 2.51.35 1.91-1.33 2.75-1.05 2.75-1.05.55 1.42.2 2.47.1 2.73.64.72 1.03 1.64 1.03 2.76 0 3.95-2.34 4.82-4.57 5.07.36.32.68.94.68 1.9 0 1.37-.01 2.48-.01 2.82 0 .27.18.59.69.49A10.26 10.26 0 0 0 22 12.26C22 6.58 17.52 2 12 2Z"/></svg>
+          </span>
+          <span class="contact-text">
+            <span class="contact-label">GitHub</span>
+            <span class="contact-value">@MarBL00126 ↗</span>
+          </span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer>© <span id="year"></span> Mariano Brizuela · Buenos Aires, Argentina</footer>
+  <script src="script.js"></script>
+</body>
+</html>
